@@ -1,0 +1,25 @@
+
+{
+  "name": "ChurrasCalcular Profissional",
+  "short_name": "ChurrasCalc",
+  "description": "Calculadora profissional de churrasco sem desperdícios.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ea580c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ea580c%22/><path d=%22M50 20c-10 15-20 20-20 35 0 12 10 20 20 20s20-8 20-20c0-15-10-20-20-35z%22 fill=%22white%22/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ea580c%22/><path d=%22M50 20c-10 15-20 20-20 35 0 12 10 20 20 20s20-8 20-20c0-15-10-20-20-35z%22 fill=%22white%22/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
